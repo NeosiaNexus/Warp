@@ -19,7 +19,7 @@ ARG JAR_SOURCE=build
 # ---------------------------------------------------------------------------
 # build: the shadow jar from the sources, for a local `docker build .`
 # ---------------------------------------------------------------------------
-FROM eclipse-temurin:25-jdk-noble@sha256:95e350ad1eb738f943e141640f7e3d797e483359a3b33c3864255bfd1ad71f8a AS build
+FROM eclipse-temurin:25-jdk-noble@sha256:4ddc1a8bdaf283421df5487411aff10b797ccf1e06a339041005114c8f489b5c AS build
 # libdeflate for this platform is built from source (jni/native/build-libdeflate.sh).
 RUN apt-get update \
     && apt-get install -y --no-install-recommends build-essential ca-certificates curl git \
